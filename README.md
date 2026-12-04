@@ -23,8 +23,8 @@ I build AI systems that run on servers and on robots.
 | --- | --- |
 | [orchflow](https://github.com/RunProgrammer/orchflow) | LLM task orchestration engine with DAG execution, human gates and crash recovery (FastAPI, Postgres, Redis, Docker) |
 | [qwen_3_implementation_0.6B](https://github.com/RunProgrammer/qwen_3_implementation_0.6B) | Qwen3-0.6B rebuilt from scratch in PyTorch and checked against Hugging Face on the real weights |
-| [multi_model_rag](https://github.com/RunProgrammer/multi_model_rag) | RAG over PDFs, scanned documents and audio |
-| [Portfolio_Alert_System](https://github.com/RunProgrammer/Portfolio_Alert_System) | Stock alert engine |
+| [multi_model_rag](https://github.com/RunProgrammer/multi_model_rag) | Agentic multimodal RAG app (Streamlit + Gemini): PDF, image OCR, audio and video ingest into a Chroma store. A learning project |
+| [Portfolio_Alert_System](https://github.com/RunProgrammer/Portfolio_Alert_System) | FastAPI service that pulls stock news, summarises it with Gemini and emails a daily digest. Live at stockalert.rundev.cloud |
 
 ## Stack
 
